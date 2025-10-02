@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+     <header class="bg-blue-600 text-white py-6 shadow-md">
+    <h1 class="text-2xl font-bold text-center">Lista de Produtos</h1>
+  </header>
+     <main class="flex-grow flex items-center justify-center py-10">
+    <section class="bg-white p-8 rounded-2xl shadow-lg w-full max-w-5xl">
+        <div class="overflow-x-auto">
+        <table class="w-full border-collapse">
+            <thead>
+            <tr class="bg-blue-600 text-white text-left">
+                <th class="py-3 px-4">Nome</th>
+                <th class="py-3 px-4">Preço</th>
+                <th class="py-3 px-4">Categoria</th>
+                <th class="py-3 px-4">Origem</th>
+                <th class="py-3 px-4">Lote</th>
+                <th class="py-3 px-4">Data de Validade</th>
+            </tr>
+            </thead>
+            <tbody id="body" class="divide-y divide-gray-200">
+
+            </tbody>
+        </table>
+        </div>
+
+        <div class="mt-6">
+        <a href="cadastro.html"
+          class="block w-full text-center bg-gray-200 text-gray-800 py-3 rounded-xl shadow-md hover:bg-gray-300 transition">
+          Voltar ao Cadastro
+        </a>
+      </div>
+        </section>
+    </main>
+    <footer class="bg-gray-200 text-center py-4 text-sm text-gray-600">
+    © 2025 Cadastro de Produtos
+  </footer>
+<script src="lista.js"></script>
+</body>
+</html>

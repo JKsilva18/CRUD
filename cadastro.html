@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <script src="cadastro.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 min-h-screen flex flex-col">
+    <header class="bg-blue-600 text-white py-6 shadow-md">
+        <h1 class="text-2xl font-bold text-center" >Cadastro de Produtos</h1>
+        
+    </header>
+     <main class="flex-grow flex items-center justify-center py-10">
+        <section class="bg-white p-8 rounded-2xl shadow-lg w-full max-w-lg">
+            <form class="space-y-6">
+
+            <div>
+                <label for="nome" class="block text-sm font-medium text-gray-700">Nome</label>
+                <input id='nome' type="text" required
+                class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+            </div>
+            <div>
+                <label for="preco" class="block text-sm font-medium text-gray-700">Preço R$ </label>
+                <input id="preco" type="number" step="0.01" min="0" required
+                class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+            </div>
+
+            <div>
+                <label for="categoria" class="block text-sm font-medium text-gray-700">Categoria</label>
+                <input id="categoria" type="text" required
+                class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+            </div>
+            
+            <div>
+                <label for="origem" class="block text-sm font-medium text-gray-700">Origem</label>
+                <input id="origem" type="text" required
+                class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+            </div>
+
+            <div>
+                <label for="lote" class="block text-sm font-medium text-gray-700">Lote</label>
+                <input id="lote" type="text" required
+                class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+            </div>
+
+            <div>
+                <label for="dtValidade" class="block text-sm font-medium text-gray-700">Data de validade</label>
+                <input id="dtValidade" type="date" required
+                class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+            </div>
+
+            <div class="pt-4">
+                <button type="submit" id="submit-btn" 
+                class="w-full bg-blue-600 text-white py-3 rounded-xl shadow-md hover:bg-blue-700 transition">
+                    Adicionar produto
+                </button>
+            </div>
+
+             <div class="text-center mt-6">
+        <a href="lista.html" 
+        class="w-full block text-center bg-gray-200 text-gray-800 py-3 rounded-xl shadow-md hover:bg-gray-300 transition">
+            Listar Produto
+        </a>
+        </div>
+
+        </form>
+
+    </section>
+       
+    </main>
+    <footer class="bg-gray-200 text-center py-4 text-sm text-gray-600">
+        © 2025 Cadastro de Produtos
+    </footer>
+    
+</body>
+</html>
